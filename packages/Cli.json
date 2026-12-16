@@ -1,0 +1,14 @@
+{
+  "name": "Cli",
+  "repo": "https://github.com/leanprover/lean4-cli",
+  "description": "A Lean 4 library for configuring Command Line Interfaces and parsing command line arguments.",
+  "versions": [
+    {
+      "version": "4.37.0",
+      "tag": "v4.37.0",
+      "rev": "34f029c3662d55f9d83b8231c636030769aaa555",
+      "toolchain": "leanprover/lean4:v4.37.0",
+      "yanked": false
+    }
+  ]
+}

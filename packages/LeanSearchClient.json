@@ -1,0 +1,14 @@
+{
+  "name": "LeanSearchClient",
+  "repo": "https://github.com/leanprover-community/LeanSearchClient",
+  "description": "Syntax for searching with natural language from Lean, using https://leansearch.net/ (may extend to other services)",
+  "versions": [
+    {
+      "version": "4.37.0",
+      "tag": "v4.37.0",
+      "rev": "bb1df0f7eae8bd95584b37b5f6bd33c6440d2e3c",
+      "toolchain": "leanprover/lean4:v4.37.0",
+      "yanked": false
+    }
+  ]
+}

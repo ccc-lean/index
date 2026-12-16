@@ -1,0 +1,14 @@
+{
+  "name": "importGraph",
+  "repo": "https://github.com/leanprover-community/import-graph",
+  "description": "Tool to analyse the import structure of lean projects.",
+  "versions": [
+    {
+      "version": "4.37.0",
+      "tag": "v4.37.0",
+      "rev": "f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4",
+      "toolchain": "leanprover/lean4:v4.37.0",
+      "yanked": false
+    }
+  ]
+}

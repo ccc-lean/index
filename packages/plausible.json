@@ -1,0 +1,14 @@
+{
+  "name": "plausible",
+  "repo": "https://github.com/leanprover-community/plausible",
+  "description": "",
+  "versions": [
+    {
+      "version": "4.37.0",
+      "tag": "v4.37.0",
+      "rev": "a8bf4891aaf66ddc65658bd750547a9bf92d24e9",
+      "toolchain": "leanprover/lean4:v4.37.0",
+      "yanked": false
+    }
+  ]
+}

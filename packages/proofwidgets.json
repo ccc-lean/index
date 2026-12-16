@@ -1,0 +1,14 @@
+{
+  "name": "proofwidgets",
+  "repo": "https://github.com/leanprover-community/ProofWidgets4",
+  "description": "Helper toolkit for creating your own Lean 4 UserWidgets",
+  "versions": [
+    {
+      "version": "0.0.123",
+      "tag": "v0.0.123",
+      "rev": "b73b2425e20b658d63cd5ae2ed30be6348834470",
+      "toolchain": "leanprover/lean4:v4.37.0",
+      "yanked": false
+    }
+  ]
+}

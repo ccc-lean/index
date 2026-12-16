@@ -1,0 +1,14 @@
+{
+  "name": "batteries",
+  "repo": "https://github.com/leanprover-community/batteries",
+  "description": "The \"batteries included\" extended library for the Lean programming language and theorem prover",
+  "versions": [
+    {
+      "version": "4.37.0",
+      "tag": "v4.37.0",
+      "rev": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+      "toolchain": "leanprover/lean4:v4.37.0",
+      "yanked": false
+    }
+  ]
+}

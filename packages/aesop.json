@@ -1,0 +1,14 @@
+{
+  "name": "aesop",
+  "repo": "https://github.com/leanprover-community/aesop",
+  "description": "White-box automation for Lean 4",
+  "versions": [
+    {
+      "version": "4.37.0",
+      "tag": "v4.37.0",
+      "rev": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+      "toolchain": "leanprover/lean4:v4.37.0",
+      "yanked": false
+    }
+  ]
+}
