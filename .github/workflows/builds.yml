@@ -1,0 +1,52 @@
+# Prebuilt builds for Linux: builds packages of the index at their latest version with
+# lake-plus, uploads `lake pack` archives to the release `builds`, and records them in
+# the packages' entries (`builds`), so `lake build` downloads them instead of compiling.
+# macOS builds are made locally with the same script (GitHub's macOS runners are scarce).
+name: builds
+
+on:
+  workflow_dispatch:
+    inputs:
+      packages:
+        description: Packages to build (space-separated)
+        default: batteries aesop Qq plausible LeanSearchClient Cli importGraph proofwidgets
+      lakeplus:
+        description: lake-plus toolchain (elan name)
+        default: ccc-lean/lean4:v4.37.0-lakeplus.1
+
+permissions:
+  contents: write
+
+jobs:
+  linux:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install elan and lake-plus
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          "$HOME/.elan/bin/elan" toolchain install "${{ inputs.lakeplus }}"
+          dir=$(echo "${{ inputs.lakeplus }}" | sed 's|/|--|; s|:|---|')
+          echo "LAKE=$HOME/.elan/toolchains/$dir/bin/lake" >> "$GITHUB_ENV"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          curl -sSfL -o "$RUNNER_TEMP/build-prebuilt.sh" \
+            https://raw.githubusercontent.com/ccc-lean/lean4/lake-plus/doc/ccc-claude/build-prebuilt.sh
+          chmod +x "$RUNNER_TEMP/build-prebuilt.sh"
+      - name: Build, upload, and record
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --global advice.detachedHead false
+          failed=
+          for p in ${{ inputs.packages }}; do
+            if [ -n "$(jq -r '.versions | last | .builds // [] | map(select(.platform == "linux" or .platform == "any")) | .[0].url // empty' "packages/$p.json")" ]; then
+              echo "$p: already has a linux build"; continue
+            fi
+            "$RUNNER_TEMP/build-prebuilt.sh" --publish . "$p" "$RUNNER_TEMP/work" || failed="$failed $p"
+          done
+          git add packages
+          git diff --cached --quiet || { git commit -m "Linux builds: ${{ inputs.packages }}"; git push; }
+          if [ -n "$failed" ]; then echo "failed:$failed"; exit 1; fi

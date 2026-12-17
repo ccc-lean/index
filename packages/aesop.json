@@ -1,13 +1,20 @@
 {
+  "description": "White-box automation for Lean 4",
   "name": "aesop",
   "repo": "https://github.com/leanprover-community/aesop",
-  "description": "White-box automation for Lean 4",
   "versions": [
     {
-      "version": "4.37.0",
-      "tag": "v4.37.0",
+      "builds": [
+        {
+          "platform": "any",
+          "toolchain": "leanprover/lean4:v4.37.0",
+          "url": "https://github.com/ccc-lean/index/releases/download/builds/aesop-4.37.0-darwin_aarch64.tar.gz"
+        }
+      ],
       "rev": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+      "tag": "v4.37.0",
       "toolchain": "leanprover/lean4:v4.37.0",
+      "version": "4.37.0",
       "yanked": false
     }
   ]

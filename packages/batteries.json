@@ -1,15 +1,21 @@
-{"versions":
- [{"yanked": false,
-   "version": "4.37.0",
-   "toolchain": "leanprover/lean4:v4.37.0",
-   "tag": "v4.37.0",
-   "rev": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
-   "builds":
-   [{"url":
-     "https://github.com/ccc-lean/index/releases/download/builds/batteries-4.37.0-darwin_aarch64.tar.gz",
-     "toolchain": "leanprover/lean4:v4.37.0",
-     "platform": "darwin_aarch64"}]}],
- "repo": "https://github.com/leanprover-community/batteries",
- "name": "batteries",
- "description":
- "The \"batteries included\" extended library for the Lean programming language and theorem prover"}
+{
+  "description": "The \"batteries included\" extended library for the Lean programming language and theorem prover",
+  "name": "batteries",
+  "repo": "https://github.com/leanprover-community/batteries",
+  "versions": [
+    {
+      "builds": [
+        {
+          "platform": "darwin_aarch64",
+          "toolchain": "leanprover/lean4:v4.37.0",
+          "url": "https://github.com/ccc-lean/index/releases/download/builds/batteries-4.37.0-darwin_aarch64.tar.gz"
+        }
+      ],
+      "rev": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+      "tag": "v4.37.0",
+      "toolchain": "leanprover/lean4:v4.37.0",
+      "version": "4.37.0",
+      "yanked": false
+    }
+  ]
+}

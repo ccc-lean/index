@@ -1,13 +1,20 @@
 {
+  "description": "Helper toolkit for creating your own Lean 4 UserWidgets",
   "name": "proofwidgets",
   "repo": "https://github.com/leanprover-community/ProofWidgets4",
-  "description": "Helper toolkit for creating your own Lean 4 UserWidgets",
   "versions": [
     {
-      "version": "0.0.123",
-      "tag": "v0.0.123",
+      "builds": [
+        {
+          "platform": "darwin_aarch64",
+          "toolchain": "leanprover/lean4:v4.37.0",
+          "url": "https://github.com/ccc-lean/index/releases/download/builds/proofwidgets-0.0.123-darwin_aarch64.tar.gz"
+        }
+      ],
       "rev": "b73b2425e20b658d63cd5ae2ed30be6348834470",
+      "tag": "v0.0.123",
       "toolchain": "leanprover/lean4:v4.37.0",
+      "version": "0.0.123",
       "yanked": false
     }
   ]

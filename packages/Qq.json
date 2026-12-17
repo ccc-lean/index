@@ -1,13 +1,20 @@
 {
+  "description": "Intuitive, type-safe expression quotations for Lean 4.",
   "name": "Qq",
   "repo": "https://github.com/leanprover-community/quote4",
-  "description": "Intuitive, type-safe expression quotations for Lean 4.",
   "versions": [
     {
-      "version": "4.37.0",
-      "tag": "v4.37.0",
+      "builds": [
+        {
+          "platform": "darwin_aarch64",
+          "toolchain": "leanprover/lean4:v4.37.0",
+          "url": "https://github.com/ccc-lean/index/releases/download/builds/Qq-4.37.0-darwin_aarch64.tar.gz"
+        }
+      ],
       "rev": "18f91fdfbd847b5caa9f53cab0431d61a070bb7e",
+      "tag": "v4.37.0",
       "toolchain": "leanprover/lean4:v4.37.0",
+      "version": "4.37.0",
       "yanked": false
     }
   ]

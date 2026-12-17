@@ -1,13 +1,13 @@
 {
+  "description": "The math library of Lean 4",
   "name": "mathlib",
   "repo": "https://github.com/leanprover-community/mathlib4",
-  "description": "The math library of Lean 4",
   "versions": [
     {
-      "version": "4.37.0",
-      "tag": "v4.37.0",
       "rev": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+      "tag": "v4.37.0",
       "toolchain": "leanprover/lean4:v4.37.0",
+      "version": "4.37.0",
       "yanked": false
     }
   ]

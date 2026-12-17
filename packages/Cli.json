@@ -1,13 +1,20 @@
 {
+  "description": "A Lean 4 library for configuring Command Line Interfaces and parsing command line arguments.",
   "name": "Cli",
   "repo": "https://github.com/leanprover/lean4-cli",
-  "description": "A Lean 4 library for configuring Command Line Interfaces and parsing command line arguments.",
   "versions": [
     {
-      "version": "4.37.0",
-      "tag": "v4.37.0",
+      "builds": [
+        {
+          "platform": "darwin_aarch64",
+          "toolchain": "leanprover/lean4:v4.37.0",
+          "url": "https://github.com/ccc-lean/index/releases/download/builds/Cli-4.37.0-darwin_aarch64.tar.gz"
+        }
+      ],
       "rev": "34f029c3662d55f9d83b8231c636030769aaa555",
+      "tag": "v4.37.0",
       "toolchain": "leanprover/lean4:v4.37.0",
+      "version": "4.37.0",
       "yanked": false
     }
   ]
