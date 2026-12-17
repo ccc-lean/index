@@ -9,6 +9,11 @@
           "platform": "darwin_aarch64",
           "toolchain": "leanprover/lean4:v4.37.0",
           "url": "https://github.com/ccc-lean/index/releases/download/builds/importGraph-4.37.0-darwin_aarch64.tar.gz"
+        },
+        {
+          "platform": "linux",
+          "toolchain": "leanprover/lean4:v4.37.0",
+          "url": "https://github.com/ccc-lean/index/releases/download/builds/importGraph-4.37.0-linux.tar.gz"
         }
       ],
       "rev": "f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4",
