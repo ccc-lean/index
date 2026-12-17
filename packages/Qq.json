@@ -9,6 +9,11 @@
           "platform": "darwin_aarch64",
           "toolchain": "leanprover/lean4:v4.37.0",
           "url": "https://github.com/ccc-lean/index/releases/download/builds/Qq-4.37.0-darwin_aarch64.tar.gz"
+        },
+        {
+          "platform": "linux",
+          "toolchain": "leanprover/lean4:v4.37.0",
+          "url": "https://github.com/ccc-lean/index/releases/download/builds/Qq-4.37.0-linux.tar.gz"
         }
       ],
       "rev": "18f91fdfbd847b5caa9f53cab0431d61a070bb7e",

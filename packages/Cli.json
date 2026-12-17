@@ -9,6 +9,11 @@
           "platform": "darwin_aarch64",
           "toolchain": "leanprover/lean4:v4.37.0",
           "url": "https://github.com/ccc-lean/index/releases/download/builds/Cli-4.37.0-darwin_aarch64.tar.gz"
+        },
+        {
+          "platform": "linux",
+          "toolchain": "leanprover/lean4:v4.37.0",
+          "url": "https://github.com/ccc-lean/index/releases/download/builds/Cli-4.37.0-linux.tar.gz"
         }
       ],
       "rev": "34f029c3662d55f9d83b8231c636030769aaa555",

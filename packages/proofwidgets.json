@@ -9,6 +9,11 @@
           "platform": "darwin_aarch64",
           "toolchain": "leanprover/lean4:v4.37.0",
           "url": "https://github.com/ccc-lean/index/releases/download/builds/proofwidgets-0.0.123-darwin_aarch64.tar.gz"
+        },
+        {
+          "platform": "linux",
+          "toolchain": "leanprover/lean4:v4.37.0",
+          "url": "https://github.com/ccc-lean/index/releases/download/builds/proofwidgets-0.0.123-linux.tar.gz"
         }
       ],
       "rev": "b73b2425e20b658d63cd5ae2ed30be6348834470",
